@@ -8,6 +8,8 @@ This is a **hypothesis-generating** model with largely uncalibrated parameters.
 Predictions are relative and falsifiable, not quantitative. It is not clinical
 guidance. See the preprint's Limitations section.
 
+[![DOI](https://zenodo.org/badge/1288320806.svg)](https://doi.org/10.5281/zenodo.21167568)
+
 ## What this is
 
 A two-compartment (muscle vs KRAS-G13D tumor) model of mTORC1-driven anabolic
