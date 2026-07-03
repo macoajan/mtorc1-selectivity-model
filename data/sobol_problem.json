@@ -1,0 +1,1 @@
+{"num_vars": 8, "names": ["F_G13D", "d", "gamma", "tau_win", "beta_phi", "phi", "theta", "a_G13D"], "bounds": [[0.0, 1.2], [0.0, 1.0], [0.0, 2.0], [1.0, 12.0], [0.5, 3.0], [0.2, 1.0], [-0.5, 0.5], [0.1, 0.8]], "sample_scaled": true}

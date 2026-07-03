@@ -1,0 +1,1 @@
+{"x": [1.402633224348682, 3.6944624800301584, 4.0, 1.0, 0.8, 1.5], "desc": {"vars": {"pulse_offset_h": 1.403, "n_pulses_day": 3.694, "exercise_hour": 4.0, "carb_frac": 1.0, "ins_bolus": 0.8, "pulse_width_h": 1.5}, "ISA": 0.485, "mass_end": 1.6174, "MPS_AUC": 102.691, "tumor_mTORC1_AUC": 156.222, "glycolysis_AUC": 225.75, "n_pulses_total": 28}, "fun": -0.48496108193477766}

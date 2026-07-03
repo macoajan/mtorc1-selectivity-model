@@ -1,0 +1,1 @@
+{"num_vars": 8, "names": ["F_G13D", "d", "avid", "hmb_tumor_vis", "w_H", "gamma", "beta_phi", "phi"], "bounds": [[0.0, 1.2], [0.0, 1.0], [0.0, 1.2], [0.0, 0.5], [0.2, 1.0], [0.0, 2.0], [0.5, 3.0], [0.2, 1.0]], "sample_scaled": true}
