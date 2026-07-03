@@ -139,7 +139,7 @@ ODE model integrated with `scipy.integrate.solve_ivp` (LSODA). Optimization by `
 
 **Competing interests:** The author declares no competing interests.
 
-**Data and code availability:** The model modules (`mtorc1_model.py`, `mtorc1_reform.py`, `mtorc1_optimize.py`, `mtorc1_boolean.py`) and all analysis data files (Sobol samples and indices, protocol definitions, calibration and search records) are available in the associated public repository.
+**Data and code availability:** The model modules (`mtorc1_model.py`, `mtorc1_reform.py`, `mtorc1_optimize.py`, `mtorc1_boolean.py`) and all analysis data files (Sobol samples and indices, protocol definitions, calibration and search records) are available in the [associated public repository](https://github.com/macoajan/mtorc1-selectivity-model/).
 
 *Statement: research and mechanistic-modeling content. Not medical advice. Treatment, nutrition, and supplementation decisions for oncology patients rest with qualified healthcare professionals with access to the full clinical context.*
 
